@@ -1,4 +1,4 @@
-# Hi, I'm Sreemanth Jungavani 👋
+# Hi, I'm Sreemanth J 👋
 
 **Senior Full Stack .NET Developer | C# | ASP.NET Core | REST APIs | Angular | Azure | SQL Server**
 
